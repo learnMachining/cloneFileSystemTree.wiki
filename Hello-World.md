@@ -96,5 +96,8 @@ ___
         - [] sub first
         - [] sub second
 
+4. emoji
+    * :smile:
+    * :blush:
 
     
