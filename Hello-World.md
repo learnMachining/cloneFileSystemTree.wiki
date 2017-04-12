@@ -1,4 +1,4 @@
-<h1 align="center">This is the center title </h1>
+<h1 align="center">This is center title </h1>
 
 ## 1 This is first section
 this is a sentence  
