@@ -88,13 +88,13 @@ ___
 
 3. task list
 
-    * first
-        * sub first
-        * sub second
+    - [] first
+        - [1] sub first
+        - [2] sub second
 
-    * second
-        1. sub first
-        2. sub second
+    - [1] second
+        - [] sub first
+        - [] sub second
 
 
     
